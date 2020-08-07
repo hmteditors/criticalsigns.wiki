@@ -8,7 +8,7 @@
 ### Aristonicus
 
 - text of *On Signs*
-- pages of the Venetus A
+- pages of the Venetus A:  `urn:cite2:hmt:msA.v1:`
 - images of the Venetus A
 
 ### Harley 5693
