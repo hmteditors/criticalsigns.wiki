@@ -22,5 +22,6 @@
 
 - How to index DSE records:[documentation from the HMT project](https://homermultitext.github.io/documentation/editors/dse/).
 - How to validate your work: [documentation from the HMT project](https://homermultitext.github.io/documentation/editors/validating/).
+- Summary of XML usage:  [notes from 2020 HMT Summer Experience](https://homermultitext.github.io/se2020/references/).
 
 
