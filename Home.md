@@ -9,7 +9,7 @@
 
 - text of *On Signs*: `urn:cts:hmt:aristonicus.signs.msA:`
 - pages of the Venetus A:  `urn:cite2:hmt:msA.v1:`
-- images of the Venetus A
+- images of the Venetus A: `urn:cite2:hmt:vaimg.2017a:`
 
 ### Harley 5693
 
