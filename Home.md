@@ -7,7 +7,7 @@
 
 ### Aristonicus
 
-- text of *On Signs*
+- text of *On Signs*: `urn:cts:hmt:aristonicus.signs.msA:`
 - pages of the Venetus A:  `urn:cite2:hmt:msA.v1:`
 - images of the Venetus A
 
