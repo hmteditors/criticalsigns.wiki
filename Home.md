@@ -1,3 +1,18 @@
 # Working notes
 
 - [technical checklist for collaborative editing online](https://homermultitext.github.io/se2020/techchecklist/) (from HMT Summer Experience)
+
+
+## URNs for our project
+
+### Aristonicus
+
+- text of *On Signs*
+- pages of the Venetus A
+- images of the Venetus A
+
+### Harley 5693
+
+- text of *Septem note versibus Homeri appositae*
+- pages of Harley 5693
+- image of Harley 5693
