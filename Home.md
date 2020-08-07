@@ -21,6 +21,6 @@
 ## Editing reference
 
 - How to index DSE records:[documentation from the HMT project](https://homermultitext.github.io/documentation/editors/dse/).
+- How to validate your work: [documentation from the HMT project](https://homermultitext.github.io/documentation/editors/validating/).
 
-How to validate
-See these instructions for validating content in your repository.
+
