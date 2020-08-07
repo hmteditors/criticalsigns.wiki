@@ -16,3 +16,11 @@
 - text of *Septem note versibus Homeri appositae*
 - pages of Harley 5693
 - image of Harley 5693
+
+
+## Editing reference
+
+- How to index DSE records:[documentation from the HMT project](https://homermultitext.github.io/documentation/editors/dse/).
+
+How to validate
+See these instructions for validating content in your repository.
