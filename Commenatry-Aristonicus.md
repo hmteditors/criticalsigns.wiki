@@ -10,7 +10,7 @@ The page starts in mid-sentence.
 
 4: The implied subject is Aristarchus, because it talks about his general usage of the undotted διπλῆ; Zenodotus is the only subject of γράφει in the Venetus A, meaning that this is a quote from Zenodotus and thus close to the original
 
-
+5: Why does νοησας use  ὄτι in this sentence and μὴ in the last? 
 
 ## urn:cts:hmt:aristonicus.signs.msA:2
 
