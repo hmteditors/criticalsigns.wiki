@@ -12,6 +12,9 @@ The page starts in mid-sentence.
 
 5: Why does νοησας use  ὄτι in this sentence and μὴ in the last? 
 
+6: αυτωι - dative of possession? 
+
+
 ## urn:cts:hmt:aristonicus.signs.msA:2
 
 
