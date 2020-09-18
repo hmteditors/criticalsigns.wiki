@@ -14,6 +14,19 @@ The page starts in mid-sentence.
 
 6: αυτωι - dative of possession? 
 
+10: Transitive verb when the use of the sign indicates that something is a fact. That may be connected to εστι σημαινων, which seems more like English word order than Greek; ελεγετο - why the imperfect? is it middle or passive? Does it refer to the sign and its meaning by Aristarchus, as opposed to something Aristonichus has already said? Does it match εστι σημαινων? "Just as it was being indicated"
+
+12: αδυνατον - used to conclude the argument, because it is "unable" to be Homeric
+Importantly, Aristarchus had a commentary on the Odyssey, which is what Aristonichus is referring to. According to Professor Smith, the phrase beginning with adunaton is most likely Aristarchan language.
+
+13: ποιηματων - could refer to the specific, non-Homeric lines, or might refer to the composition as a whole. We're going with the lines.
+
+14: "as a wife" is implied by εχω. It's a normal use of the word which no longer translates well into English; "to be given in marriage" is syntactically reversed from the Greek, but again, it works better in English.
+
+15: αιτιας - the charge of athetesis, specifically; literally, the lines have "missed their mark" in terms of order, but we thought it would be okay to phrase this more idiomatically. The present tense in English has the continuous effect of the perfect used in the Greek.
+
+
+
 
 ## urn:cts:hmt:aristonicus.signs.msA:2
 
