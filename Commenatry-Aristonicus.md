@@ -1,5 +1,7 @@
 ## urn:cts:hmt:aristonicus.signs.msA:1
 
+Introduction: This is the only remaining page of Aristonichus'... It is a page from a larger work about critical signs. It is in the same hand as the rest of the Venetus A. It references Zenodotus specifically and uses Aristarchan language, implying... (How detailed? Who is the audience?)
+
 The page starts in mid-sentence.
 
 1: [ἦ - There is no iota subscript, but we assume that this is a form of εἰμί due to the breathing. Or is it saying to use ἦ instead of ἔφη?](http://folio2.furman.edu/lsj/?urn=urn:cite2:hmt:lsj.chicago_md:n46571a)
