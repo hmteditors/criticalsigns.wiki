@@ -17,4 +17,9 @@ All seven *Iliad* passages are in fact marked with the diple.  This is of course
 
 Either προς or οτι can indicate the rationale (λογος) for use of a critical sign.
 
+η διπλη οτι : 48 occurrences
+
+η διπλη προς : 19 occurrences
+
+(We should look at the nouns that occur after η διπλη προς !)
 
