@@ -13,3 +13,8 @@ All seven *Iliad* passages are in fact marked with the diple.  This is of course
 4 occurrences are in main scholia, 2 each in intermarginal and interior scholia.  There is both a main scholion and an intermarginal scholion on 5.39.  This kind of Aristarchan commentary could be transmitted in more or less compressed through sources for each of those zones.
 
 
+## προς/οτι
+
+Either προς or οτι can indicate the rationale (λογος) for use of a critical sign.
+
+
