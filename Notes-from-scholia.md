@@ -21,5 +21,5 @@ Either προς or οτι can indicate the rationale (λογος) for use of a c
 
 η διπλη προς : 19 occurrences
 
-(We should look at the nouns that occur after η διπλη προς !)
+(We should look at the nouns that occur after η διπλη προς ! They include το ζητουμενον, το σημαινομενον, το σχημα, την ερμηνειαν, την ηδιοτητα της φρασεως, την επαναληψιν, το αμφιβολον )
 
