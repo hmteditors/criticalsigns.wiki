@@ -7,7 +7,7 @@ A scholion to Iliad 5.707 begins η διπλη προς την ομωνυμια�
 
 Elsewhere, προς την ομωνυμιαν is always the opening phrase of the scholion, and so (like initial οτι) in that context elliptically explains the reason for the critical sign: "[the critical sign is there] in response to/to mark ομωνυμια." 
 
-All seven *Iliad* passages are in fact marked with the diple.  This is of course what we would expect from the discussion in the extant fragment of Aristonicus (σημειοῦται δὲ πρὸς τὸν αὐτὸν ἀπεριστίκτωι διπλῆι τὰς ὁμωνυμίας ἁπάσας).  It also explains why the phrase προς την ομωνυμιαν is enough by itself to introduce a scholion: the reader knows commentary on ομωνυμια are only marked by the diple, so that is the kind of sign this scholion explains.
+All seven *Iliad* passages are in fact marked with the diple.  This is of course what we would expect from the discussion in the extant fragment of Aristonicus, who emphasizes that the diple is used in *all* instances of ομωνυμια (σημειοῦται δὲ πρὸς τὸν αὐτὸν ἀπεριστίκτωι διπλῆι τὰς ὁμωνυμίας ἁπάσας).  It also explains why the phrase προς την ομωνυμιαν is enough by itself to introduce a scholion: the reader knows commentary on ομωνυμια are only marked by the diple, so that is the kind of sign this scholion explains.
 
 
 4 occurrences are in main scholia, 2 each in intermarginal and interior scholia.  There is both a main scholion and an intermarginal scholion on 5.39.  This kind of Aristarchan commentary could be transmitted in more or less compressed through sources for each of those zones.
