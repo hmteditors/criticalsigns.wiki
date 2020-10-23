@@ -1,6 +1,6 @@
 Line 1: περὶ τῶν παρ' Ἀρϊστάρχου σημηων, παρατιθεμένων τῶ Ὀμήρω~ 
 
-About the signs of Aristarchus, placed next to Homer.
+About the signs handed down from Aristarchus, placed next to Homer.
 
 Line 2: Obelos.
 
