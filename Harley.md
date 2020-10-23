@@ -12,3 +12,5 @@
 
 
 * First five align well with Aristonicus, six and seven will require more analysis
+
+* Tilde with slash - slash says "extend this", tilde from circumflex, okay to interpret as a genitive plural ending
