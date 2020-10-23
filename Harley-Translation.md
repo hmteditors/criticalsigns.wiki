@@ -22,10 +22,8 @@ Line 10: Whereas the undotted diple, near a [tropos], a backstory, a foreign wor
 
 Line 11: Whereas the dotted diple, near Zenodotian commentary.
 
-Line 12: Whereas the asterisk, near ...
+Line 12: Whereas the asterisk, near the Homeric material that is well-placed.
 
-Line 13: Whereas the asterisk with the obelos...
+Line 13: Whereas the asterisk with the obelos,... when it is placed out of season is indicated through the obelos.
 
 Line 14: Whereas the antisigma...
-
-Line 15:
