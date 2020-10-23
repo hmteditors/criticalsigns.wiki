@@ -16,13 +16,13 @@ Line 7: Antisigma
 
 Line 8: Two dots
 
-Line 9: The obelos is placed near athetized lines.
+Line 9: The obelos is applied in response to athetesis.
 
-Line 10: Whereas the undotted diple, near a [tropos], a backstory, a foreign word, or another such thing.
+Line 10: Whereas the undotted diple, in response to a [tropos], a backstory, a foreign word, or another such thing.
 
-Line 11: Whereas the dotted diple, near Zenodotian commentary.
+Line 11: Whereas the dotted diple, in response to Zenodotian commentary.
 
-Line 12: Whereas the asterisk, near the Homeric material that is well-placed.
+Line 12: Whereas the asterisk, in response to the Homeric material that is well-placed.
 
 Line 13: Whereas the asterisk with the obelos,... when it is placed out of season is indicated through the obelos.
 
