@@ -20,7 +20,7 @@ recta & aversa superne obelata
 chi & ro, φ fi & ro, anchora superior, anchora inferior alogus,
 
 his solis in ad nota ti onib[us?], Hennii Lucii & historicorum usi sunt, Varrius Hennius Helius aequae &  protius Probus qui illas in Virgilio & Horatio & Lucretio, Homero Aristarchus, obelus versibus apponitur hac causa. pisistratas quondam Atheniensium Tyrannus inordinata & confusa ad huc poeesi Homeri priemio solicitare proposuit. eos quia ordiassent. iisque prenunomine in sigulos versus singulos obelos constituit. Mercede multi inducti pauperes quibus ingenium affluebat. Qm aut in venire disponere debebat. non potiefant fingendo plurimos versus opris nobilitadam corruperunt. Unde evenit ut posteo prudentiores viri quorus summus in hac re faita...
-quosi aut malos aut nonhomeritos obelum potissime notatidum exhistimarent, Nam & plsius  
+quosi aut malos aut nonhomeritos obelum potissime notatidum exhistimarent, Nam & ipsius Homeri proprios & non & eodignos. eadem hac nota condemnarunt.
 ****
 
 The Thyestes of Varius Begins
@@ -37,8 +37,7 @@ right and reversed diple with an obelos,
 
 chi and rho, phi and rho, superior anchor, inferior [irrational] anchor
 
-Once upon a time, [this guy] the tyrant of Athens, because the poetry of Homer was still [inordinata et confusa], proposed to, in the name of a reward, stirring these people to action because they had ordered them. The [ingenium] of many poor people abounded. Since they were not able to discover or arrange... many poor people with an excess of creativity corrupted them by inventing lines. Later on, men who were more knowledgeable frequently rejected the lines, and in this matter the greatest was Aristarchus. As often as they rejected the verses on the grounds that they were either bad or not Homeric, they judged that it should be marked with an obelos above all. 
-
+Once upon a time, [this guy] the tyrant of Athens, because the poetry of Homer was still [inordinata et confusa], proposed to, in the name of a reward, stirring these people to action because they had ordered them. The [ingenium] of many poor people abounded. Since they were not able to discover or arrange... many poor people with an excess of creativity corrupted them by inventing lines. Later on, men who were more knowledgeable frequently rejected the lines, and in this matter the greatest was Aristarchus. As often as they rejected the verses on the grounds that they were either bad or not Homeric, they judged that it should be marked in particular with the obelos. For they condemned with the same sign lines that were in some sense properly Homeric but not worthy of him. 
 
 NOTE: 
 
@@ -55,5 +54,7 @@ poeesi - not technically a word, taken from Greek and then turned into an ablati
 Libri confusi - Cicero uses this phrase to refer to the pre-pisistrian(???) Homer, LOOK MORE INTO THIS.
 
 Qm - abbreviation for something quoniam
+
+Unworthy Homeric lines - that's new. 
 
 Please help, I'm struggling here.
